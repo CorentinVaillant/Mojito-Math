@@ -1,6 +1,6 @@
 
-#include "math/matrix.hpp"
-#include "utils/assert.hpp"
+#include "mjt_math/matrix.hpp"
+#include "mjt_utils/assert.hpp"
 
 auto main() -> int {
 

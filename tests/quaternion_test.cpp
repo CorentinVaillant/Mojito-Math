@@ -1,7 +1,7 @@
 
-#include "math/linalg.hpp"
-#include "math/quaternion.hpp"
-#include "utils/assert.hpp"
+#include "mjt_math/linalg.hpp"
+#include "mjt_math/quaternion.hpp"
+#include "mjt_utils/assert.hpp"
 
 auto main() -> int {
 

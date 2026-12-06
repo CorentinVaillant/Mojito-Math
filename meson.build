@@ -7,10 +7,11 @@ project(
         'b_ndebug=if-release',
     ],
     version: '0.1',
+    meson_version: '>=1.1'
 )
 
 deps = [
-    dependency('utils'),
+    dependency('mjt_utils'),
 ]
 
 incdir = [

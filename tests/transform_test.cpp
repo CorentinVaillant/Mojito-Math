@@ -1,6 +1,6 @@
 
-#include "math/transform.hpp"
-#include "utils/assert.hpp"
+#include "mjt_math/transform.hpp"
+#include "mjt_utils/assert.hpp"
 
 auto main() -> int {
 

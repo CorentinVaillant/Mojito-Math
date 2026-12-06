@@ -3,8 +3,8 @@
 #include <format>
 #include <type_traits>
 
-#include "utils/assert.hpp"
 #include "./concepts.hpp"
+#include "mjt_utils/assert.hpp"
 
 namespace mjt {
 
@@ -105,10 +105,10 @@ struct VEC {
       return y;
     case 2:
       return z;
-    case 4:
+    case 3:
       return w;
     default:
-      mjtassert(false, "Unreachable code !!");
+      mjtassert(false, "Unreachable code, for {}.", typeid(This).name());
       return x; // UNREACHABLE
     }
   }
@@ -125,10 +125,10 @@ struct VEC {
       return y;
     case 2:
       return z;
-    case 4:
+    case 3:
       return w;
     default:
-      mjtassert(false, "Unreachable code !!");
+      mjtassert(false, "Unreachable code, for {}.", typeid(This).name());
       return x; // UNREACHABLE
     }
   }
