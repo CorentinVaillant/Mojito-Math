@@ -131,6 +131,12 @@ struct VEC {
     return {BIN_OP(==, COMMA, this, rhs)};
   }
 
+  constexpr auto operator!=(const This& rhs) const -> VEC<bool>
+    requires Comparable<T>
+  {
+    return {BIN_OP(!=, COMMA, this, rhs)};
+  }
+
   constexpr auto operator<(const This& rhs) const -> VEC<bool> {
     return {BIN_OP(<, COMMA, this, rhs)};
   }

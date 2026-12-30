@@ -3,8 +3,8 @@
 #include <format>
 #include <type_traits>
 
-#include "mjt_utils/assert.hpp"
 #include "./concepts.hpp"
+#include "mjt_utils/assert.hpp"
 
 namespace mjt {
 
@@ -123,6 +123,12 @@ struct VEC {
     requires Comparable<T>
   {
     return {BIN_OP(==, COMMA, this, rhs)};
+  }
+
+  constexpr auto operator!=(const This& rhs) const -> VEC<bool>
+    requires Comparable<T>
+  {
+    return {BIN_OP(!=, COMMA, this, rhs)};
   }
 
   constexpr auto operator<(const This& rhs) const -> VEC<bool> {

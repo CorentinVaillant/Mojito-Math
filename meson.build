@@ -48,6 +48,7 @@ tests = {
     'quaternion_test': ['quaternion_test', 'tests/quaternion_test.cpp', [], false],
     'transform_test': ['transform_test', 'tests/transform_test.cpp', [], false],
     'vec_test': ['vec_test', 'tests/vec_test.cpp', [], false],
+    'interval_test': ['interval_test', 'tests/interval_test.cpp', [], false],
 }
 
 foreach name, exe : tests
