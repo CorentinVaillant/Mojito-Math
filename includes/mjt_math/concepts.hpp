@@ -14,6 +14,8 @@ template <typename T> struct OptionalNTTP {
   constexpr OptionalNTTP(T v) : has_value(true), value(v) {}
 };
 
+///@concept AdditiveGroup
+///@todo
 template <typename T>
 concept AdditiveGroup = requires(T a, T b) {
   { a + b } -> std::convertible_to<T>;
@@ -21,21 +23,30 @@ concept AdditiveGroup = requires(T a, T b) {
   { -a } -> std::convertible_to<T>;
 };
 
+///@concept MultiplicativeGroup
+///@todo
 template <typename T>
 concept MultiplicativeGroup = requires(T a, T b) {
   { a * b } -> std::convertible_to<T>;
   { a / b } -> std::convertible_to<T>;
 };
 
+///@concept Field
+///@todo
 template <typename T>
 concept Field = AdditiveGroup<T> && MultiplicativeGroup<T>;
 
+
+///@concept Comparable
+///@todo
 template <typename T>
 concept Comparable = requires(T a, T b) {
   { a == b } -> std::convertible_to<bool>;
   { a != b } -> std::convertible_to<bool>;
 };
 
+///@concept Ordered
+///@todo
 template <typename T>
 concept Ordered = Comparable<T> && requires(T a, T b) {
   { a > b } -> std::convertible_to<bool>;
